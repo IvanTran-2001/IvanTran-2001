@@ -6,11 +6,11 @@ I build tools for people I work with. I’m looking for a full-time software eng
 
 ## [FriendChise](https://github.com/IvanTran-2001/FriendChise)
 
-At Walker’s Doughnuts, finding a recipe meant digging through a pile of paper. Changing the batch size meant getting out a calculator. I pitched a tool for both jobs and built the web and iPhone apps our team could use on shift.
+At Walker’s Doughnuts in Moonee Ponds, finding a recipe meant digging through a pile of paper. Changing the batch size meant getting out a calculator. I pitched and built web and iPhone apps for our team at that store.
 
 One puzzle I kept coming back to was **what counts as the same task?** Scanning a folder of overlapping checklist photos created duplicates. I borrowed an idea from Git and built a review step so staff could decide which tasks to merge.
 
-I’ve reviewed over 100 pull requests and maintain a suite of 440+ tests with Vitest and Playwright. The Next.js site and React Native app share a TypeScript API backed by PostgreSQL.
+I’ve reviewed over 100 pull requests and maintain a suite of 440+ tests with Vitest and Playwright. The Next.js site and React Native app share a TypeScript API backed by PostgreSQL. I designed it so additional stores could keep their tasks and rosters separate.
 
 [Live site](https://friendchise.app/) · [App Store](https://apps.apple.com/au/app/friendchise/id6797785868) · [Engineering notes](https://ivantran-2001.github.io/projects/friendchise.html) · [Mobile source](https://github.com/IvanTran-2001/friendchise-mobile-app)
 
